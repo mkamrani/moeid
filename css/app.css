@@ -336,20 +336,6 @@ input[type="range"] { width: 100%; accent-color: var(--blue); }
 .document table { width: 100%; border-collapse: collapse; }
 .document th, .document td { padding: 10px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
 .document th { background: #edf3ff; }
-.gantt-list { display: grid; gap: 12px; }
-.gantt-task {
-  padding: 16px;
-  display: grid;
-  gap: 10px;
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-}
-.gantt-task > div:first-child { display: flex; justify-content: space-between; gap: 12px; }
-.gantt-task span { color: var(--muted); font-size: .85rem; }
-.progress-track { height: 14px; overflow: hidden; background: #e7edf3; border-radius: 99px; }
-.progress-track i { height: 100%; display: block; background: var(--blue); border-radius: inherit; }
-.gantt-task label { display: grid; grid-template-columns: 45px 1fr; align-items: center; gap: 8px; }
 
 @media (min-width: 700px) {
   nav a { padding: 9px 15px; font-size: .95rem; }

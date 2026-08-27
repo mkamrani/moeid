@@ -21,16 +21,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Install · LightLab</title>
+  <title>Set up · LightLab</title>
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
   <main class="page">
     <section class="empty-state">
       <span>☀</span>
-      <p class="eyebrow">Database setup</p>
-      <h1>Install LightLab</h1>
-      <p>Creates the LDR information and experiment tables in MySQL.</p>
+      <p class="eyebrow">First-time setup</p>
+      <h1>Prepare LightLab</h1>
+      <p>Add the lesson content and prepare a place for saved experiments.</p>
       <?php if ($error): ?>
         <p class="message error"><?= htmlspecialchars($error, ENT_QUOTES, 'UTF-8') ?></p>
       <?php endif; ?>
@@ -39,7 +39,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <a class="button" href="index.php">Open LightLab</a>
       <?php else: ?>
         <form method="post">
-          <button class="button" type="submit">Create database</button>
+          <button class="button" type="submit">Finish setup</button>
         </form>
       <?php endif; ?>
     </section>

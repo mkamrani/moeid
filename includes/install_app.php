@@ -104,7 +104,7 @@ function lightlab_install(): string
     }
 
     file_put_contents(__DIR__ . '/installed.lock', date(DATE_ATOM));
-    return 'LightLab database is ready.';
+    return 'LightLab is ready.';
 }
 
 function lightlab_installed(): bool

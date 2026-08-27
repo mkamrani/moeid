@@ -16,13 +16,13 @@
     <h1>Planning LightLab</h1>
 
     <section>
-      <h2>Purpose and audience</h2>
-      <p>LightLab will teach Years 9–10 students how one mechatronics component, the light-dependent resistor (LDR), works. Students will learn the theory, change a virtual light level and save their observations.</p>
+      <h2>Purpose and intended users</h2>
+      <p>LightLab introduces the light-dependent resistor (LDR) to people who are new to electronics. It combines a clear explanation with an interactive light experiment and saved observations.</p>
     </section>
 
     <section>
       <h2>Scope</h2>
-      <p><strong>Included:</strong> one LDR lesson, one interactive experiment, saved MySQL results, three screens, PHP OOP, responsive GUI and documentation.</p>
+      <p><strong>Included:</strong> one focused LDR lesson, an interactive experiment, persistent results, three responsive screens and supporting documentation.</p>
       <p><strong>Not included:</strong> physical hardware, user accounts, multiple sensor types, exact laboratory calculations or an online code editor.</p>
     </section>
 
@@ -30,9 +30,9 @@
       <h2>Stakeholders</h2>
       <table>
         <tr><th>Stakeholder</th><th>Need</th></tr>
-        <tr><td>Years 9–10 students</td><td>Clear language and a visual experiment</td></tr>
-        <tr><td>Teacher</td><td>Evidence of OOP, MySQL, GUI and two-way data</td></tr>
-        <tr><td>Student developer</td><td>A product that can be explained and demonstrated</td></tr>
+        <tr><td>First-time learners</td><td>Clear language and a visual experiment</td></tr>
+        <tr><td>Content reviewers</td><td>Accurate explanations and realistic examples</td></tr>
+        <tr><td>Product maintainer</td><td>A focused system that is easy to test and update</td></tr>
       </table>
     </section>
 
@@ -52,7 +52,7 @@
         <tr><th>Risk</th><th>Response</th></tr>
         <tr><td>Project becomes too complicated</td><td>Limit it to one sensor and three screens.</td></tr>
         <tr><td>MySQL does not start during the demonstration</td><td>Use <code>make start</code> and rehearse on the same laptop.</td></tr>
-        <tr><td>Students think estimates are exact measurements</td><td>Label the simulation as an educational model.</td></tr>
+        <tr><td>Estimated values are mistaken for measurements</td><td>Clearly identify the simulation as an educational model.</td></tr>
         <tr><td>Data is lost</td><td>Keep source-code backups and demonstrate with non-essential test data.</td></tr>
       </table>
     </section>
@@ -60,11 +60,11 @@
     <section>
       <h2>Success criteria</h2>
       <ul>
-        <li>A student can explain that more light produces lower LDR resistance.</li>
+        <li>A first-time user can explain that more light produces lower LDR resistance.</li>
         <li>The lamp changes when the light level crosses the adjustable trigger.</li>
         <li>An experiment can be saved, loaded, edited and deleted.</li>
         <li>All three screens work on a phone-sized and laptop-sized display.</li>
-        <li>The developer can explain the three classes and two MySQL tables.</li>
+        <li>The codebase remains understandable through three focused classes and two related data tables.</li>
       </ul>
     </section>
   </main>

@@ -19,7 +19,7 @@ try {
         (int) ($_POST['trigger_level'] ?? 30),
         (string) ($_POST['notes'] ?? ''),
     );
-    flash_set('success', 'Experiment saved to MySQL.');
+    flash_set('success', 'Experiment saved.');
     redirect('results.php');
 } catch (InvalidArgumentException $error) {
     flash_set('error', $error->getMessage());

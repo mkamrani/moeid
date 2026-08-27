@@ -105,7 +105,7 @@ require __DIR__ . '/includes/header.php';
     </label>
 
     <button class="button" type="submit">
-      <?= $savedExperiment ? 'Update experiment' : 'Save experiment to MySQL' ?>
+      <?= $savedExperiment ? 'Update experiment' : 'Save experiment' ?>
     </button>
   </form>
 </div>
