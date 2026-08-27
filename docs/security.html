@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security · LightLab</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-icon">☀</span> LightLab</a>
+    <nav><a href="index.html">All documents</a></nav>
+  </header>
+  <main class="page document">
+    <p class="eyebrow">Security considerations</p>
+    <h1>Risks and solutions</h1>
+    <p>LightLab does not collect names, passwords or personal information. It still protects its forms and database from common website attacks.</p>
+
+    <section>
+      <table>
+        <tr><th>Risk</th><th>Solution implemented</th></tr>
+        <tr>
+          <td>SQL injection through a title, note or ID</td>
+          <td>PDO prepared statements keep user values separate from SQL commands.</td>
+        </tr>
+        <tr>
+          <td>Cross-site scripting through saved text</td>
+          <td>The <code>h()</code> helper applies <code>htmlspecialchars()</code> before text is displayed.</td>
+        </tr>
+        <tr>
+          <td>Another website sends a hidden save or delete request</td>
+          <td>Every changing form has a random CSRF token checked by the server.</td>
+        </tr>
+        <tr>
+          <td>Invalid or extreme input</td>
+          <td>PHP limits light to 0–100 and limits title and observation lengths.</td>
+        </tr>
+        <tr>
+          <td>The browser sends made-up calculated values</td>
+          <td>Only the light level is accepted. PHP recalculates resistance, voltage and lamp state.</td>
+        </tr>
+        <tr>
+          <td>Private source folders are opened directly</td>
+          <td>The router and <code>.htaccess</code> block classes, includes, SQL and scripts.</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Local demonstration limits</h2>
+      <p>The site is designed for a classroom demonstration on localhost. A public version would also need HTTPS, user accounts and permission checks so each student could access only their own experiments.</p>
+    </section>
+  </main>
+</body>
+</html>

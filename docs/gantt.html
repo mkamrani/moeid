@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dynamic Gantt chart · LightLab</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-icon">☀</span> LightLab</a>
+    <nav><a href="index.html">All documents</a></nav>
+  </header>
+  <main class="page document">
+    <p class="eyebrow">Dynamic Gantt chart</p>
+    <h1>Five-week development plan</h1>
+    <p>Move any progress slider. The bar, percentage and overall progress update immediately and are remembered by this browser.</p>
+    <p class="message success" data-overall></p>
+    <section class="gantt-list" data-task-list></section>
+    <button class="button secondary" type="button" data-reset>Reset progress</button>
+  </main>
+  <script src="gantt-data.js"></script>
+  <script src="gantt.js"></script>
+</body>
+</html>

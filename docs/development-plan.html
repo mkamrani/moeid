@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Development plan · LightLab</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-icon">☀</span> LightLab</a>
+    <nav><a href="index.html">All documents</a></nav>
+  </header>
+  <main class="page document">
+    <p class="eyebrow">Development plan</p>
+    <h1>How LightLab is built</h1>
+
+    <section>
+      <h2>Three screens</h2>
+      <ol>
+        <li><strong>Learn:</strong> factual explanation, comparisons, circuit and uses.</li>
+        <li><strong>Experiment:</strong> light slider, visual scene, readings and save form.</li>
+        <li><strong>Results:</strong> saved experiments with load, edit and delete actions.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Object-oriented design</h2>
+      <table>
+        <tr><th>Class</th><th>Responsibility</th><th>Main methods</th></tr>
+        <tr><td><code>Database</code></td><td>Connect to MySQL using PDO</td><td><code>pdo()</code></td></tr>
+        <tr><td><code>LightSensor</code></td><td>Represent the LDR and calculate a reading</td><td><code>first()</code>, <code>simulate()</code></td></tr>
+        <tr><td><code>Experiment</code></td><td>Manage experiment records</td><td><code>all()</code>, <code>find()</code>, <code>save()</code>, <code>delete()</code></td></tr>
+      </table>
+      <p>The page asks a <code>LightSensor</code> object for a result. It does not contain the resistance calculation itself. The <code>Experiment</code> class owns all SQL for student results.</p>
+    </section>
+
+    <section>
+      <h2>Database design</h2>
+      <table>
+        <tr><th>Table</th><th>Stored data</th></tr>
+        <tr><td><code>light_sensors</code></td><td>LDR name, explanation, typical dark/bright resistance and uses</td></tr>
+        <tr><td><code>experiments</code></td><td>Title, light level, calculated resistance, voltage, lamp state, observation and dates</td></tr>
+      </table>
+      <p>Two-way data is demonstrated when the site reads LDR information and saved experiments from MySQL, then creates, updates and deletes experiment records.</p>
+    </section>
+
+    <section>
+      <h2>Educational model</h2>
+      <p>The light slider is 0% darkness to 100% bright light. The model estimates resistance between 200 kΩ and 1 kΩ using a logarithmic curve. A 10 kΩ fixed resistor and 5 V supply calculate the voltage-divider output. A second slider adjusts the controller’s lamp trigger between 10% and 60%.</p>
+      <p>These numbers demonstrate the relationship. Actual values vary between LDR models and must be measured with real equipment.</p>
+    </section>
+
+    <section>
+      <h2>Testing</h2>
+      <ul>
+        <li>At 0%, resistance is high and the lamp is on.</li>
+        <li>At 100%, resistance is low and the lamp is off.</li>
+        <li>Changing the trigger changes the point where the lamp switches.</li>
+        <li>Saving creates a result visible on the Results screen.</li>
+        <li>Loading restores its title, observation and light level.</li>
+        <li>Updating changes the same record; deleting removes it.</li>
+        <li>Titles and observations are safely displayed as text.</li>
+        <li>All controls are usable at 375 px screen width.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Class demonstration</h2>
+      <ol>
+        <li>Explain the dark/bright resistance cards on Learn.</li>
+        <li>Open Experiment and move the slider below 30%.</li>
+        <li>Write an observation and save it.</li>
+        <li>Load the result, edit it and save again.</li>
+        <li>Point out the three classes and two database tables.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
